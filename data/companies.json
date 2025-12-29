@@ -1,0 +1,138 @@
+[
+  {
+    "id": "village-capital",
+    "name": "Village Capital",
+    "slug": "village-capital",
+    "logo_url": "",
+    "description": "Village Capital is a venture capital firm and accelerator that supports entrepreneurs solving real-world problems. They focus on impact-driven startups across sectors including financial health, future of work, food and agriculture, and health.",
+    "firm_types": ["Accelerator", "Venture Capital Firm"],
+    "investment_strategies": ["Impact Investing", "Early Stage", "Seed"],
+    "investment_roles": ["Lead Investor", "Co-Investor"],
+    "establishment_year": "2009",
+    "mission": "To reinvent the system to back the entrepreneurs of the future.",
+    "investment_philosophy": "We believe entrepreneurs solving real-world problems build stronger companies. We use a peer-selected investment model where entrepreneurs in our accelerator programs evaluate each other.",
+    "overview": {
+      "values": "Impact-first investing, Peer selection, Entrepreneur empowerment",
+      "ownership": "Independent",
+      "demographics": "Global focus with emphasis on underserved markets",
+      "risk_tolerance": "High (early-stage focus)",
+      "case_studies": "Invested in 100+ companies globally including several successful exits"
+    },
+    "track_record": {
+      "team_experience": "Team includes former entrepreneurs, investors, and sector experts with deep expertise in impact investing.",
+      "notable_achievements": "Pioneered the peer-selected investment model. Portfolio companies have raised $5B+ in follow-on funding.",
+      "project_track_record": "100+ investments across 25+ countries"
+    },
+    "legal_and_compliance": {
+      "registration": "SEC Registered Investment Adviser",
+      "compliance_notes": ""
+    },
+    "contact_information": {
+      "email": "info@vilcap.com",
+      "phone": "",
+      "linkedin": "https://www.linkedin.com/company/village-capital",
+      "twitter": "https://twitter.com/vilaboracapital",
+      "website": "https://vilcap.com",
+      "address": "1201 West Peachtree Street NW, Suite 2625, Atlanta, GA 30309"
+    },
+    "faq": [
+      {
+        "question": "What stages does Village Capital invest in?",
+        "answer": "Village Capital primarily invests at the seed and early stages, typically writing first checks between $50K-$250K."
+      },
+      {
+        "question": "What sectors does Village Capital focus on?",
+        "answer": "Financial health, future of work, food and agriculture, health, and energy."
+      }
+    ],
+    "similar_firms": ["Techstars", "Y Combinator", "500 Global", "Plug and Play"]
+  },
+  {
+    "id": "sequoia-capital",
+    "name": "Sequoia Capital",
+    "slug": "sequoia-capital",
+    "logo_url": "",
+    "description": "Sequoia Capital is a legendary venture capital firm that has backed companies like Apple, Google, YouTube, Instagram, WhatsApp, and Airbnb. They partner with founders from idea to IPO and beyond.",
+    "firm_types": ["Venture Capital Firm", "Growth Equity"],
+    "investment_strategies": ["Seed", "Series A", "Series B", "Growth"],
+    "investment_roles": ["Lead Investor"],
+    "establishment_year": "1972",
+    "mission": "To help daring founders build legendary companies.",
+    "investment_philosophy": "We help the daring build legendary companies. We partner with founders from idea to IPO and beyond.",
+    "overview": {
+      "values": "Long-term partnership, Founder-friendly, Excellence",
+      "ownership": "Partnership",
+      "demographics": "Global with offices in US, China, India, Europe",
+      "risk_tolerance": "Varied (seed to growth)",
+      "case_studies": "Apple, Google, YouTube, Instagram, WhatsApp, Airbnb, Stripe"
+    },
+    "track_record": {
+      "team_experience": "World-class team of investors and operators with deep expertise across technology sectors.",
+      "notable_achievements": "Backed companies now worth over $3 trillion in combined market value.",
+      "project_track_record": "1000+ investments over 50+ years"
+    },
+    "legal_and_compliance": {
+      "registration": "SEC Registered Investment Adviser",
+      "compliance_notes": ""
+    },
+    "contact_information": {
+      "email": "",
+      "phone": "",
+      "linkedin": "https://www.linkedin.com/company/sequoia-capital",
+      "twitter": "https://twitter.com/sequoia",
+      "website": "https://sequoiacap.com",
+      "address": "2800 Sand Hill Road, Suite 101, Menlo Park, CA 94025"
+    },
+    "faq": [
+      {
+        "question": "What stages does Sequoia invest in?",
+        "answer": "Sequoia invests across all stages from seed to growth and public markets."
+      }
+    ],
+    "similar_firms": ["Andreessen Horowitz", "Benchmark", "Accel", "Kleiner Perkins"]
+  },
+  {
+    "id": "andreessen-horowitz",
+    "name": "Andreessen Horowitz",
+    "slug": "andreessen-horowitz",
+    "logo_url": "",
+    "description": "Andreessen Horowitz (a16z) is a venture capital firm that backs bold entrepreneurs building the future through technology. Known for their extensive operational support and network.",
+    "firm_types": ["Venture Capital Firm", "Growth Equity", "Crypto Fund"],
+    "investment_strategies": ["Seed", "Series A", "Series B", "Growth", "Crypto"],
+    "investment_roles": ["Lead Investor", "Co-Investor"],
+    "establishment_year": "2009",
+    "mission": "To back the most talented technology entrepreneurs.",
+    "investment_philosophy": "We believe in backing founders with bold visions and providing them with the operational support and network to achieve their goals.",
+    "overview": {
+      "values": "Founder-first, Network effects, Operational excellence",
+      "ownership": "Partnership",
+      "demographics": "Global with HQ in Silicon Valley",
+      "risk_tolerance": "High",
+      "case_studies": "Facebook, Twitter, Airbnb, Coinbase, GitHub, Slack"
+    },
+    "track_record": {
+      "team_experience": "Founded by Marc Andreessen and Ben Horowitz, legendary tech entrepreneurs.",
+      "notable_achievements": "Built one of the most influential VC firms in Silicon Valley in just 15 years.",
+      "project_track_record": "500+ investments across multiple funds"
+    },
+    "legal_and_compliance": {
+      "registration": "SEC Registered Investment Adviser",
+      "compliance_notes": ""
+    },
+    "contact_information": {
+      "email": "",
+      "phone": "",
+      "linkedin": "https://www.linkedin.com/company/a16z",
+      "twitter": "https://twitter.com/a16z",
+      "website": "https://a16z.com",
+      "address": "2865 Sand Hill Road, Suite 101, Menlo Park, CA 94025"
+    },
+    "faq": [
+      {
+        "question": "What makes a16z different?",
+        "answer": "a16z provides extensive operational support through a dedicated team of 100+ operators who help portfolio companies with recruiting, marketing, and business development."
+      }
+    ],
+    "similar_firms": ["Sequoia Capital", "Benchmark", "Founders Fund", "Greylock"]
+  }
+]

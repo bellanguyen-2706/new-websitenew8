@@ -1,0 +1,606 @@
+/* stylelint-disable at-rule-no-unknown */
+/* CQ Website globals.css (Tailwind v4 + shadcn/ui)
+   - Design tokens synced from Figma (app.capq.ai design system)
+   - Maps CQ semantic tokens to shadcn variables
+   - Supports Light/Dark mode switching */
+
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Make semantic tokens available as Tailwind color utilities */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* Sidebar tokens */
+  --color-sidebar: var(--sidebar-background);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Radius tokens */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  /* Font family definitions - Inter loaded via next/font in layout.tsx */
+  :root {
+    --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+    --font-serif: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  :root {
+    /* ══════════════════════════════════════════════════════════════════════════
+       CQ DESIGN TOKENS - LIGHT MODE (from Figma)
+       ══════════════════════════════════════════════════════════════════════════ */
+
+    /* Background */
+    --cq-background: #FFFFFF;
+    --cq-background-brand: #0F172A;
+
+    /* Surface */
+    --cq-surface-primary: #FFFFFF;
+    --cq-surface-secondary: #F4F4F5;
+    --cq-surface-disabled: #E4E4E7;
+    --cq-surface-danger: #DC2626;
+    --cq-surface-selected: #EFF6FF;
+
+    /* Text */
+    --cq-text-primary: #18181B;
+    --cq-text-secondary: #52525B;
+    --cq-text-territory: #71717A;
+    --cq-text-disable: #A1A1AA;
+    --cq-text-placeholder: #A1A1AA;
+    --cq-text-invert: #FFFFFF;
+    --cq-text-link: #2563EB;
+    --cq-text-error: #DC2626;
+    --cq-text-yellow: #A16207;
+
+    /* Icon */
+    --cq-icon-primary: #18181B;
+    --cq-icon-secondary: #71717A;
+    --cq-icon-territory: #A1A1AA;
+    --cq-icon-disable: #D4D4D8;
+    --cq-icon-placeholder: #D4D4D8;
+    --cq-icon-invert: #FFFFFF;
+    --cq-icon-link: #2563EB;
+    --cq-icon-error: #DC2626;
+
+    /* Stroke */
+    --cq-stroke-primary: #E4E4E7;
+    --cq-stroke-secondary: #F4F4F5;
+    --cq-stroke-focus: #18181B;
+    --cq-stroke-link: #2563EB;
+    --cq-stroke-error: #DC2626;
+
+    /* Input */
+    --cq-input: #E4E4E7;
+
+    /* Button */
+    --cq-button-black: #18181B;
+    --cq-button-invert: #FFFFFF;
+    --cq-button-primary: #2563EB;
+    --cq-button-secondary: #F4F4F5;
+    --cq-button-tertiary: #DBEAFE;
+    --cq-button-dark: #1F2937;
+    --cq-button-danger: #DC2626;
+
+    /* Badge */
+    --cq-badge-dark: #111827;
+    --cq-badge-gray: #F4F4F5;
+    --cq-badge-white: #FFFFFF;
+    --cq-badge-red: #DC2626;
+    --cq-badge-blue: #DBEAFE;
+    --cq-badge-yellow: #FEF3C7;
+
+    /* Card */
+    --cq-card: #FFFFFF;
+    --cq-card-foreground: #0F172A;
+
+    /* Chart */
+    --cq-chart-1: #2A9D90;
+    --cq-chart-2: #E76E50;
+    --cq-chart-3: #274754;
+    --cq-chart-4: #E8C468;
+    --cq-chart-5: #F4A462;
+
+    /* Sidebar */
+    --cq-sidebar-background: #FAFAFA;
+    --cq-sidebar-foreground: #3F3F46;
+    --cq-sidebar-primary: #0F172A;
+    --cq-sidebar-primary-foreground: #FAFAFA;
+    --cq-sidebar-accent: #F4F4F5;
+    --cq-sidebar-accent-foreground: #18181B;
+    --cq-sidebar-border: #E5E7EB;
+    --cq-sidebar-ring: #A1A1AA;
+
+    /* Separator */
+    --cq-separator-primary: #E4E4E7;
+    --cq-separator-secondary: #F4F4F5;
+
+    /* Switch */
+    --cq-switch-primary: #1D4ED8;
+    --cq-switch-secondary: #18181B;
+    --cq-switch-off: #E5E7EB;
+
+    /* Calendar */
+    --cq-calendar-current: #E5E7EB;
+    --cq-calendar-hover: #E5E7EB;
+    --cq-calendar-selected: #18181B;
+
+    /* Other */
+    --cq-foreground: #18181B;
+    --cq-secondary: #F4F4F5;
+    --cq-secondary-foreground: #18181B;
+    --cq-destructive: #DC2626;
+    --cq-destructive-foreground: #FEF2F2;
+    --cq-popover: #FFFFFF;
+    --cq-popover-foreground: #18181B;
+    --cq-ring: #18181B;
+    --cq-ring-offset: #FFFFFF;
+    --cq-accent: #F4F4F5;
+    --cq-accent-foreground: #18181B;
+    --cq-muted: #F4F4F5;
+    --cq-muted-foreground: #71717A;
+
+    /* ══════════════════════════════════════════════════════════════════════════
+       SHADCN SEMANTIC TOKENS - LIGHT MODE
+       ══════════════════════════════════════════════════════════════════════════ */
+    --background: var(--cq-background);
+    --foreground: var(--cq-text-primary);
+
+    --card: var(--cq-card);
+    --card-foreground: var(--cq-card-foreground);
+
+    --popover: var(--cq-popover);
+    --popover-foreground: var(--cq-popover-foreground);
+
+    --primary: var(--cq-button-primary);
+    --primary-foreground: #FFFFFF;
+
+    --secondary: var(--cq-secondary);
+    --secondary-foreground: var(--cq-secondary-foreground);
+
+    --muted: var(--cq-muted);
+    --muted-foreground: var(--cq-muted-foreground);
+
+    --accent: var(--cq-accent);
+    --accent-foreground: var(--cq-accent-foreground);
+
+    --destructive: var(--cq-destructive);
+    --destructive-foreground: var(--cq-destructive-foreground);
+
+    --border: var(--cq-stroke-primary);
+    --input: var(--cq-input);
+    --ring: var(--cq-ring);
+
+    --chart-1: var(--cq-chart-1);
+    --chart-2: var(--cq-chart-2);
+    --chart-3: var(--cq-chart-3);
+    --chart-4: var(--cq-chart-4);
+    --chart-5: var(--cq-chart-5);
+
+    --sidebar-background: var(--cq-sidebar-background);
+    --sidebar-foreground: var(--cq-sidebar-foreground);
+    --sidebar-primary: var(--cq-sidebar-primary);
+    --sidebar-primary-foreground: var(--cq-sidebar-primary-foreground);
+    --sidebar-accent: var(--cq-sidebar-accent);
+    --sidebar-accent-foreground: var(--cq-sidebar-accent-foreground);
+    --sidebar-border: var(--cq-sidebar-border);
+    --sidebar-ring: var(--cq-sidebar-ring);
+
+    --radius: 0.375rem;
+  }
+
+  .dark {
+    /* ══════════════════════════════════════════════════════════════════════════
+       CQ DESIGN TOKENS - DARK MODE (from Figma)
+       ══════════════════════════════════════════════════════════════════════════ */
+
+    /* Background */
+    --cq-background: #0F172A;
+    --cq-background-brand: #FFFFFF;
+
+    /* Surface */
+    --cq-surface-primary: #0F172A;
+    --cq-surface-secondary: #1E293B;
+    --cq-surface-disabled: #334155;
+    --cq-surface-danger: #7F1D1D;
+    --cq-surface-selected: #7F1D1D;
+
+    /* Text */
+    --cq-text-primary: #FAFAFA;
+    --cq-text-secondary: #D4D4D8;
+    --cq-text-territory: #71717A;
+    --cq-text-disable: #3F3F46;
+    --cq-text-placeholder: #52525B;
+    --cq-text-invert: #000000;
+    --cq-text-link: #2563EB;
+    --cq-text-error: #DC2626;
+    --cq-text-yellow: #A16207;
+
+    /* Icon */
+    --cq-icon-primary: #FAFAFA;
+    --cq-icon-secondary: #D4D4D8;
+    --cq-icon-territory: #71717A;
+    --cq-icon-disable: #52525B;
+    --cq-icon-placeholder: #52525B;
+    --cq-icon-invert: #000000;
+    --cq-icon-link: #1D4ED8;
+    --cq-icon-error: #DC2626;
+
+    /* Stroke */
+    --cq-stroke-primary: #27272A;
+    --cq-stroke-secondary: #18181B;
+    --cq-stroke-focus: #F4F4F5;
+    --cq-stroke-link: #2563EB;
+    --cq-stroke-error: #DC2626;
+
+    /* Input */
+    --cq-input: #27272A;
+
+    /* Button */
+    --cq-button-black: #FFFFFF;
+    --cq-button-invert: #18181B;
+    --cq-button-primary: #1D4ED8;
+    --cq-button-secondary: #F4F4F5;
+    --cq-button-tertiary: #1E3A8A;
+    --cq-button-dark: #FFFFFF;
+    --cq-button-danger: #EF4444;
+
+    /* Badge */
+    --cq-badge-dark: #F3F4F6;
+    --cq-badge-gray: #111827;
+    --cq-badge-white: #000000;
+    --cq-badge-red: #EF4444;
+    --cq-badge-blue: #1E3A8A;
+    --cq-badge-yellow: #78350F;
+
+    /* Card */
+    --cq-card: #0F172A;
+    --cq-card-foreground: #FAFAFA;
+
+    /* Chart */
+    --cq-chart-1: #2662D9;
+    --cq-chart-2: #E23670;
+    --cq-chart-3: #E88C30;
+    --cq-chart-4: #AF57DB;
+    --cq-chart-5: #2EB88A;
+
+    /* Sidebar */
+    --cq-sidebar-background: #0F172A;
+    --cq-sidebar-foreground: #F4F4F5;
+    --cq-sidebar-primary: #0F172A;
+    --cq-sidebar-primary-foreground: #FFFFFF;
+    --cq-sidebar-accent: #27272A;
+    --cq-sidebar-accent-foreground: #F4F4F5;
+    --cq-sidebar-border: #27272A;
+    --cq-sidebar-ring: #D4D4D8;
+
+    /* Separator */
+    --cq-separator-primary: #27272A;
+    --cq-separator-secondary: #18181B;
+
+    /* Switch */
+    --cq-switch-primary: #1D4ED8;
+    --cq-switch-secondary: #F4F4F5;
+    --cq-switch-off: #111827;
+
+    /* Calendar */
+    --cq-calendar-current: #1F2937;
+    --cq-calendar-hover: #1F2937;
+    --cq-calendar-selected: #FFFFFF;
+
+    /* Other */
+    --cq-foreground: #FAFAFA;
+    --cq-secondary: #27272A;
+    --cq-secondary-foreground: #FAFAFA;
+    --cq-destructive: #7F1D1D;
+    --cq-destructive-foreground: #FEF2F2;
+    --cq-popover: #18181B;
+    --cq-popover-foreground: #FAFAFA;
+    --cq-ring: #D4D4D8;
+    --cq-ring-offset: #FFFFFF;
+    --cq-accent: #27272A;
+    --cq-accent-foreground: #FAFAFA;
+    --cq-muted: #27272A;
+    --cq-muted-foreground: #A1A1AA;
+
+    /* ══════════════════════════════════════════════════════════════════════════
+       SHADCN SEMANTIC TOKENS - DARK MODE
+       ══════════════════════════════════════════════════════════════════════════ */
+    --background: var(--cq-background);
+    --foreground: var(--cq-text-primary);
+
+    --card: var(--cq-card);
+    --card-foreground: var(--cq-card-foreground);
+
+    --popover: var(--cq-popover);
+    --popover-foreground: var(--cq-popover-foreground);
+
+    --primary: var(--cq-button-primary);
+    --primary-foreground: #FFFFFF;
+
+    --secondary: var(--cq-secondary);
+    --secondary-foreground: var(--cq-secondary-foreground);
+
+    --muted: var(--cq-muted);
+    --muted-foreground: var(--cq-muted-foreground);
+
+    --accent: var(--cq-accent);
+    --accent-foreground: var(--cq-accent-foreground);
+
+    --destructive: var(--cq-destructive);
+    --destructive-foreground: var(--cq-destructive-foreground);
+
+    --border: var(--cq-stroke-primary);
+    --input: var(--cq-input);
+    --ring: var(--cq-ring);
+
+    --chart-1: var(--cq-chart-1);
+    --chart-2: var(--cq-chart-2);
+    --chart-3: var(--cq-chart-3);
+    --chart-4: var(--cq-chart-4);
+    --chart-5: var(--cq-chart-5);
+
+    --sidebar-background: var(--cq-sidebar-background);
+    --sidebar-foreground: var(--cq-sidebar-foreground);
+    --sidebar-primary: var(--cq-sidebar-primary);
+    --sidebar-primary-foreground: var(--cq-sidebar-primary-foreground);
+    --sidebar-accent: var(--cq-sidebar-accent);
+    --sidebar-accent-foreground: var(--cq-sidebar-accent-foreground);
+    --sidebar-border: var(--cq-sidebar-border);
+    --sidebar-ring: var(--cq-sidebar-ring);
+
+    --radius: 0.375rem;
+  }
+
+  /* ══════════════════════════════════════════════════════════════════════════
+     BASE STYLES
+     ══════════════════════════════════════════════════════════════════════════ */
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+  }
+
+  /* Override tracking-tight for serif fonts to prevent compression */
+  .font-serif,
+  h1.font-serif,
+  h2.font-serif,
+  h3.font-serif,
+  [class*="font-serif"] {
+    font-weight: 400;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   ANIMATIONS
+   ════════════════════════════════════════════════════════════════════════════ */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.6s ease-out forwards;
+}
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out forwards;
+}
+.animate-scale-in {
+  animation: scale-in 0.5s ease-out forwards;
+}
+.animate-slide-in {
+  animation: slide-in-right 0.5s ease-out forwards;
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
+
+.delay-100 {
+  animation-delay: 100ms;
+}
+.delay-200 {
+  animation-delay: 200ms;
+}
+.delay-300 {
+  animation-delay: 300ms;
+}
+.delay-400 {
+  animation-delay: 400ms;
+}
+.delay-500 {
+  animation-delay: 500ms;
+}
+.delay-600 {
+  animation-delay: 600ms;
+}
+.delay-700 {
+  animation-delay: 700ms;
+}
+.delay-800 {
+  animation-delay: 800ms;
+}
+
+.animate-on-load {
+  opacity: 0;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   UTILITY CLASSES
+   ════════════════════════════════════════════════════════════════════════════ */
+.card-hover {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgb(0 0 0 / 0.1);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--chart-4) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.grid-pattern {
+  background-image: linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.noise-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+/* Fix serif font letter-spacing - override tracking-tight utility */
+h1.font-serif.tracking-tight,
+h2.font-serif.tracking-tight,
+h3.font-serif.tracking-tight,
+.font-serif.tracking-tight,
+h1[class*="tracking-tight"],
+h2[class*="tracking-tight"],
+h3[class*="tracking-tight"] {
+  letter-spacing: normal !important;
+}

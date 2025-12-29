@@ -1,0 +1,2710 @@
+{
+  "colors": {
+    "accent-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.95686274766922,
+          0.95686274766922,
+          0.9607843160629272
+        ],
+        "alpha": 1,
+        "hex": "#F4F4F5"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4967",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:edc2012e43c1efdab3b0c9d50a972a6741fb4ef4/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/100",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "accent-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.15294118225574493,
+          0.15294118225574493,
+          0.16470588743686676
+        ],
+        "alpha": 1,
+        "hex": "#27272A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4975",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:96eab26ca46bb0d9be7d406e002b62c858eeed0c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/800",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "accent-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941176488995552,
+          0.0941176488995552,
+          0.10588235408067703
+        ],
+        "alpha": 1,
+        "hex": "#18181B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4982",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "accent-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9803921580314636,
+          0.9803921580314636,
+          0.9803921580314636
+        ],
+        "alpha": 1,
+        "hex": "#FAFAFA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4968",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "background-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#FFFFFF"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4969",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:d8eaf295527554df82729c44c2950ef9693193a2/-1:-1",
+          "targetVariableName": "tailwind colors/base/white",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "background-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.03529411926865578,
+          0.03529411926865578,
+          0.04313725605607033
+        ],
+        "alpha": 1,
+        "hex": "#09090B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4970",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:b99b6d86ca3d58cba2b2a24e16276958d14909e9/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/950",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "border-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8941176533699036,
+          0.8941176533699036,
+          0.9058823585510254
+        ],
+        "alpha": 1,
+        "hex": "#E4E4E7"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4971",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:381406a1067a2c5e125fc4ef7ce1b831f2d30b0c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/200",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "border-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.15294118225574493,
+          0.15294118225574493,
+          0.16470588743686676
+        ],
+        "alpha": 1,
+        "hex": "#27272A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4972",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:96eab26ca46bb0d9be7d406e002b62c858eeed0c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/800",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "card-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#FFFFFF"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4973",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:d8eaf295527554df82729c44c2950ef9693193a2/-1:-1",
+          "targetVariableName": "tailwind colors/base/white",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "card-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.03529411926865578,
+          0.03529411926865578,
+          0.04313725605607033
+        ],
+        "alpha": 1,
+        "hex": "#09090B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4974",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:b99b6d86ca3d58cba2b2a24e16276958d14909e9/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/950",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "card-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.03529411926865578,
+          0.03529411926865578,
+          0.04313725605607033
+        ],
+        "alpha": 1,
+        "hex": "#09090B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4976",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:b99b6d86ca3d58cba2b2a24e16276958d14909e9/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/950",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "card-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9803921580314636,
+          0.9803921580314636,
+          0.9803921580314636
+        ],
+        "alpha": 1,
+        "hex": "#FAFAFA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4977",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "destructive-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8627451062202454,
+          0.14901961386203766,
+          0.14901961386203766
+        ],
+        "alpha": 1,
+        "hex": "#DC2626"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4978",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:e93f3c5bb99c7dff11ccd02839d2ed03f71feaed/-1:-1",
+          "targetVariableName": "tailwind colors/red/600",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "destructive-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.49803921580314636,
+          0.11372549086809158,
+          0.11372549086809158
+        ],
+        "alpha": 1,
+        "hex": "#7F1D1D"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4979",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:bad7ad8c639396553e5b38d20795882b931b79c1/-1:-1",
+          "targetVariableName": "tailwind colors/red/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "destructive-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9960784316062927,
+          0.9490196108818054,
+          0.9490196108818054
+        ],
+        "alpha": 1,
+        "hex": "#FEF2F2"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4980",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:b587656970028230614d5ca641242765ca3815b5/-1:-1",
+          "targetVariableName": "tailwind colors/red/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "destructive-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9960784316062927,
+          0.9490196108818054,
+          0.9490196108818054
+        ],
+        "alpha": 1,
+        "hex": "#FEF2F2"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:4:4981",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:b587656970028230614d5ca641242765ca3815b5/-1:-1",
+          "targetVariableName": "tailwind colors/red/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941176488995552,
+          0.0941176488995552,
+          0.10588235408067703
+        ],
+        "alpha": 1,
+        "hex": "#18181B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:77",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9803921580314636,
+          0.9803921580314636,
+          0.9803921580314636
+        ],
+        "alpha": 1,
+        "hex": "#FAFAFA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:79",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "input-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8941176533699036,
+          0.8941176533699036,
+          0.9058823585510254
+        ],
+        "alpha": 1,
+        "hex": "#E4E4E7"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:80",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:381406a1067a2c5e125fc4ef7ce1b831f2d30b0c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/200",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "input-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.15294118225574493,
+          0.15294118225574493,
+          0.16470588743686676
+        ],
+        "alpha": 1,
+        "hex": "#27272A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:81",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:96eab26ca46bb0d9be7d406e002b62c858eeed0c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/800",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "muted-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.95686274766922,
+          0.95686274766922,
+          0.9607843160629272
+        ],
+        "alpha": 1,
+        "hex": "#F4F4F5"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:82",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:edc2012e43c1efdab3b0c9d50a972a6741fb4ef4/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/100",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "muted-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.15294118225574493,
+          0.15294118225574493,
+          0.16470588743686676
+        ],
+        "alpha": 1,
+        "hex": "#27272A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:83",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:96eab26ca46bb0d9be7d406e002b62c858eeed0c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/800",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "muted-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4431372582912445,
+          0.4431372582912445,
+          0.47843137383461
+        ],
+        "alpha": 1,
+        "hex": "#71717A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:96",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:5a9668310a8036d65436042f33f7bb27cc819205/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/500",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "muted-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6313725709915161,
+          0.6313725709915161,
+          0.6666666865348816
+        ],
+        "alpha": 1,
+        "hex": "#A1A1AA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:97",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:1622f69c2fe0abc28b63287b2c095874a9950c0a/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/400",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "popover-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#FFFFFF"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:84",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:d8eaf295527554df82729c44c2950ef9693193a2/-1:-1",
+          "targetVariableName": "tailwind colors/base/white",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "popover-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.03529411926865578,
+          0.03529411926865578,
+          0.04313725605607033
+        ],
+        "alpha": 1,
+        "hex": "#09090B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:85",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:b99b6d86ca3d58cba2b2a24e16276958d14909e9/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/950",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "popover-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.03529411926865578,
+          0.03529411926865578,
+          0.04313725605607033
+        ],
+        "alpha": 1,
+        "hex": "#09090B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:86",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:b99b6d86ca3d58cba2b2a24e16276958d14909e9/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/950",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "popover-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9803921580314636,
+          0.9803921580314636,
+          0.9803921580314636
+        ],
+        "alpha": 1,
+        "hex": "#FAFAFA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:87",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "primary-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941176488995552,
+          0.0941176488995552,
+          0.10588235408067703
+        ],
+        "alpha": 1,
+        "hex": "#18181B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:13095:32",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "primary-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9803921580314636,
+          0.9803921580314636,
+          0.9803921580314636
+        ],
+        "alpha": 1,
+        "hex": "#FAFAFA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:13095:33",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "primary-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9803921580314636,
+          0.9803921580314636,
+          0.9803921580314636
+        ],
+        "alpha": 1,
+        "hex": "#FAFAFA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:88",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "primary-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941176488995552,
+          0.0941176488995552,
+          0.10588235408067703
+        ],
+        "alpha": 1,
+        "hex": "#18181B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:89",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "ring-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941176488995552,
+          0.0941176488995552,
+          0.10588235408067703
+        ],
+        "alpha": 1,
+        "hex": "#18181B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:90",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "ring-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8313725590705872,
+          0.8313725590705872,
+          0.8470588326454163
+        ],
+        "alpha": 1,
+        "hex": "#D4D4D8"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:91",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:e969cd29c02db78efd27b3a540e93bcc7f934732/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/300",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "secondary-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.95686274766922,
+          0.95686274766922,
+          0.9607843160629272
+        ],
+        "alpha": 1,
+        "hex": "#F4F4F5"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:92",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:edc2012e43c1efdab3b0c9d50a972a6741fb4ef4/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/100",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "secondary-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.15294118225574493,
+          0.15294118225574493,
+          0.16470588743686676
+        ],
+        "alpha": 1,
+        "hex": "#27272A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:93",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:96eab26ca46bb0d9be7d406e002b62c858eeed0c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/800",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "secondary-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941176488995552,
+          0.0941176488995552,
+          0.10588235408067703
+        ],
+        "alpha": 1,
+        "hex": "#18181B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:94",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "secondary-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9803921580314636,
+          0.9803921580314636,
+          0.9803921580314636
+        ],
+        "alpha": 1,
+        "hex": "#FAFAFA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:95",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "chart-1-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.16470588743686676,
+          0.615686297416687,
+          0.5647059082984924
+        ],
+        "alpha": 1,
+        "hex": "#2A9D90"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6175"
+      }
+    },
+    "chart-1-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.14901961386203766,
+          0.3843137323856354,
+          0.8509804010391235
+        ],
+        "alpha": 1,
+        "hex": "#2662D9"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6196"
+      }
+    },
+    "chart-2-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9058823585510254,
+          0.4313725531101227,
+          0.3137255012989044
+        ],
+        "alpha": 1,
+        "hex": "#E76E50"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6197"
+      }
+    },
+    "chart-2-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.886274516582489,
+          0.21176470816135406,
+          0.43921568989753723
+        ],
+        "alpha": 1,
+        "hex": "#E23670"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6198"
+      }
+    },
+    "chart-3-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.15294118225574493,
+          0.27843138575553894,
+          0.3294117748737335
+        ],
+        "alpha": 1,
+        "hex": "#274754"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6199"
+      }
+    },
+    "chart-3-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9098039269447327,
+          0.5490196347236633,
+          0.1882352977991104
+        ],
+        "alpha": 1,
+        "hex": "#E88C30"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6200"
+      }
+    },
+    "chart-4-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9098039269447327,
+          0.7686274647712708,
+          0.40784314274787903
+        ],
+        "alpha": 1,
+        "hex": "#E8C468"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6201"
+      }
+    },
+    "chart-4-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.686274528503418,
+          0.34117648005485535,
+          0.8588235378265381
+        ],
+        "alpha": 1,
+        "hex": "#AF57DB"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6202"
+      }
+    },
+    "chart-5-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.95686274766922,
+          0.6431372761726379,
+          0.3843137323856354
+        ],
+        "alpha": 1,
+        "hex": "#F4A462"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6203"
+      }
+    },
+    "chart-5-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.18039216101169586,
+          0.7215686440467834,
+          0.5411764979362488
+        ],
+        "alpha": 1,
+        "hex": "#2EB88A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:449:6204"
+      }
+    },
+    "sidebar-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.24705882370471954,
+          0.24705882370471954,
+          0.27450981736183167
+        ],
+        "alpha": 1,
+        "hex": "#3F3F46"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17699",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:a0bd588dd6acdd025cb0105af1839f57df76d67c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/700",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-background-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9803921580314636,
+          0.9803921580314636,
+          0.9803921580314636
+        ],
+        "alpha": 1,
+        "hex": "#FAFAFA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17700",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-background-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941176488995552,
+          0.0941176488995552,
+          0.10588235408067703
+        ],
+        "alpha": 1,
+        "hex": "#18181B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17701",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.95686274766922,
+          0.95686274766922,
+          0.9607843160629272
+        ],
+        "alpha": 1,
+        "hex": "#F4F4F5"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17702",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:edc2012e43c1efdab3b0c9d50a972a6741fb4ef4/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/100",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-primary-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941176488995552,
+          0.0941176488995552,
+          0.10588235408067703
+        ],
+        "alpha": 1,
+        "hex": "#18181B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17703",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-primary-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.11372549086809158,
+          0.30588236451148987,
+          0.8470588326454163
+        ],
+        "alpha": 1,
+        "hex": "#1D4ED8"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17704",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:e6104d5766c0a45bd4870924dbe4dbab5332edfd/-1:-1",
+          "targetVariableName": "tailwind colors/blue/700",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-primary-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9803921580314636,
+          0.9803921580314636,
+          0.9803921580314636
+        ],
+        "alpha": 1,
+        "hex": "#FAFAFA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17705",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/50",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-primary-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#FFFFFF"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17706",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:d8eaf295527554df82729c44c2950ef9693193a2/-1:-1",
+          "targetVariableName": "tailwind colors/base/white",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-accent-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.95686274766922,
+          0.95686274766922,
+          0.9607843160629272
+        ],
+        "alpha": 1,
+        "hex": "#F4F4F5"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17707",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:edc2012e43c1efdab3b0c9d50a972a6741fb4ef4/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/100",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-accent-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.15294118225574493,
+          0.15294118225574493,
+          0.16470588743686676
+        ],
+        "alpha": 1,
+        "hex": "#27272A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17708",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:96eab26ca46bb0d9be7d406e002b62c858eeed0c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/800",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-accent-foreground-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0941176488995552,
+          0.0941176488995552,
+          0.10588235408067703
+        ],
+        "alpha": 1,
+        "hex": "#18181B"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17709",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/900",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-accent-foreground-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.95686274766922,
+          0.95686274766922,
+          0.9607843160629272
+        ],
+        "alpha": 1,
+        "hex": "#F4F4F5"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17710",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:edc2012e43c1efdab3b0c9d50a972a6741fb4ef4/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/100",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-border-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8980392217636108,
+          0.9058823585510254,
+          0.9215686321258545
+        ],
+        "alpha": 1,
+        "hex": "#E5E7EB"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17711",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:6d91971b6586ada05ce80cb218cb7c5ed89a518b/-1:-1",
+          "targetVariableName": "tailwind colors/gray/200",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-border-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.15294118225574493,
+          0.15294118225574493,
+          0.16470588743686676
+        ],
+        "alpha": 1,
+        "hex": "#27272A"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17712",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:96eab26ca46bb0d9be7d406e002b62c858eeed0c/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/800",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-ring-light": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6313725709915161,
+          0.6313725709915161,
+          0.6666666865348816
+        ],
+        "alpha": 1,
+        "hex": "#A1A1AA"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17713",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:1622f69c2fe0abc28b63287b2c095874a9950c0a/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/400",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "sidebar-ring-dark": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8313725590705872,
+          0.8313725590705872,
+          0.8470588326454163
+        ],
+        "alpha": 1,
+        "hex": "#D4D4D8"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:5140:17714",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:e969cd29c02db78efd27b3a540e93bcc7f934732/-1:-1",
+          "targetVariableName": "tailwind colors/zinc/300",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "Text color": {
+      "text-primary-light": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0941176488995552,
+            0.0941176488995552,
+            0.10588235408067703
+          ],
+          "alpha": 1,
+          "hex": "#18181B"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1:481",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:131ffe627f210746e34db712086534c67bd973d7/-1:-1",
+            "targetVariableName": "tailwind colors/zinc/900",
+            "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+            "targetVariableSetName": "1. TailwindCSS"
+          }
+        }
+      },
+      "text-primary-dark": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9803921580314636,
+            0.9803921580314636,
+            0.9803921580314636
+          ],
+          "alpha": 1,
+          "hex": "#FAFAFA"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4:4963",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:7e3e44c7b6631a93c52d626b06c52aa3793ce4f3/-1:-1",
+            "targetVariableName": "tailwind colors/zinc/50",
+            "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+            "targetVariableSetName": "1. TailwindCSS"
+          }
+        }
+      },
+      "text-second-light": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.32156863808631897,
+            0.32156863808631897,
+            0.35686275362968445
+          ],
+          "alpha": 1,
+          "hex": "#52525B"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:13091:148994",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:178029a7ec4e1a438fb77daa0395b7ae7c1d1532/-1:-1",
+            "targetVariableName": "tailwind colors/zinc/600",
+            "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+            "targetVariableSetName": "1. TailwindCSS"
+          }
+        }
+      },
+      "text-second-dark": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8313725590705872,
+            0.8313725590705872,
+            0.8470588326454163
+          ],
+          "alpha": 1,
+          "hex": "#D4D4D8"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:13091:148993",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e969cd29c02db78efd27b3a540e93bcc7f934732/-1:-1",
+            "targetVariableName": "tailwind colors/zinc/300",
+            "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+            "targetVariableSetName": "1. TailwindCSS"
+          }
+        }
+      },
+      "text-territory-light": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6313725709915161,
+            0.6313725709915161,
+            0.6666666865348816
+          ],
+          "alpha": 1,
+          "hex": "#A1A1AA"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:13095:31",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1622f69c2fe0abc28b63287b2c095874a9950c0a/-1:-1",
+            "targetVariableName": "tailwind colors/zinc/400",
+            "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+            "targetVariableSetName": "1. TailwindCSS"
+          }
+        }
+      },
+      "text-territory-dark": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4431372582912445,
+            0.4431372582912445,
+            0.47843137383461
+          ],
+          "alpha": 1,
+          "hex": "#71717A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:13095:30",
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:5a9668310a8036d65436042f33f7bb27cc819205/-1:-1",
+            "targetVariableName": "tailwind colors/zinc/500",
+            "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+            "targetVariableSetName": "1. TailwindCSS"
+          }
+        }
+      }
+    }
+  },
+  "border radius": {
+    "sm": {
+      "$type": "number",
+      "$value": 2,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1:522",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:0c1d0a00c1d9e3f0e3fee948bb71195fadd9a8ab/-1:-1",
+          "targetVariableName": "radius/rounded-sm",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "default": {
+      "$type": "number",
+      "$value": 6,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1:521",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:578e79aef4cc887515052b52706ecc0501057aff/-1:-1",
+          "targetVariableName": "radius/rounded-md",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "md": {
+      "$type": "number",
+      "$value": 6,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:37:929",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:578e79aef4cc887515052b52706ecc0501057aff/-1:-1",
+          "targetVariableName": "radius/rounded-md",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "lg": {
+      "$type": "number",
+      "$value": 8,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1:523",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:9386851f7ce96bcf50e6c87dcbca80b97f99da5b/-1:-1",
+          "targetVariableName": "radius/rounded-lg",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "xl": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:22:1434",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:7241c1f57671dc32afdf2c61a172e6e4f1886264/-1:-1",
+          "targetVariableName": "radius/rounded-xl",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    },
+    "full": {
+      "$type": "number",
+      "$value": 9999,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1:524",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:81bdc9fb3ac655e289913db1ba35269504d1bde9/-1:-1",
+          "targetVariableName": "radius/rounded-full",
+          "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+          "targetVariableSetName": "1. TailwindCSS"
+        }
+      }
+    }
+  },
+  "typography": {
+    "font family": {
+      "font-sans": {
+        "$type": "string",
+        "$value": "Inter",
+        "$extensions": {
+          "com.figma.type": "string",
+          "com.figma.variableId": "VariableID:1:516",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        }
+      },
+      "font-serif": {
+        "$type": "string",
+        "$value": "Georgia",
+        "$extensions": {
+          "com.figma.type": "string",
+          "com.figma.variableId": "VariableID:1:517",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        }
+      },
+      "font-mono": {
+        "$type": "string",
+        "$value": "Menlo",
+        "$extensions": {
+          "com.figma.type": "string",
+          "com.figma.variableId": "VariableID:1:518",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        }
+      }
+    },
+    "base sizes": {
+      "extra small": {
+        "font-size": {
+          "$type": "number",
+          "$value": 12,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:305",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:8d8ed04e954b2b8e228f1f62e91c9c0e40c95edf/-1:-1",
+              "targetVariableName": "font/size/text-xs",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:306",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3016516c6521a1b532576852f532b0153693c3fa/-1:-1",
+              "targetVariableName": "font/line-height/leading-4",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "small": {
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:11",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:092bc86c0381de98b4a5e1444e36cf935c70a7f3/-1:-1",
+              "targetVariableName": "font/size/text-sm",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:12",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:512a3a42354580d4b948f44ecbc75331e3f1ba54/-1:-1",
+              "targetVariableName": "font/line-height/leading-5",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "base": {
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:7",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:11283d212fa7a6acc83abe47e91b67d34cd4a97d/-1:-1",
+              "targetVariableName": "font/size/text-base",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:9",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5b84ffa5abe86114f6ef8b2afa04d540fc1f47f6/-1:-1",
+              "targetVariableName": "font/line-height/leading-6",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "large": {
+        "font-size": {
+          "$type": "number",
+          "$value": 18,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:13",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5a44cd8ba93266ec3072a85675a384b02e12f7b0/-1:-1",
+              "targetVariableName": "font/size/text-lg",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 28,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:14",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fd267da3427b02dac746578b0fe52b23cae19371/-1:-1",
+              "targetVariableName": "font/line-height/leading-7",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "xlarge": {
+        "font-size": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:217:3901",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:13ee307e10a66952288207b1044575f8ab9933e6/-1:-1",
+              "targetVariableName": "font/size/text-xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 28,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:217:3902",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fd267da3427b02dac746578b0fe52b23cae19371/-1:-1",
+              "targetVariableName": "font/line-height/leading-7",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "2x large": {
+        "font-size": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:217:3903",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e35974f7778f26f880935706337788238db94f65/-1:-1",
+              "targetVariableName": "font/size/text-2xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 32,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:217:3904",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c098fce0fe2cd65acc808ba777f37516f8d46efe/-1:-1",
+              "targetVariableName": "font/line-height/leading-8",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "3x large": {
+        "font-size": {
+          "$type": "number",
+          "$value": 30,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:239:1286",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ea62b45ea3572798be1dd7528ba92a7304d89092/-1:-1",
+              "targetVariableName": "font/size/text-3xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 36,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:239:1287",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6b71a7277e33ac54623bf9f0ef537fe51f6a8252/-1:-1",
+              "targetVariableName": "font/line-height/leading-9",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "4x large": {
+        "font-size": {
+          "$type": "number",
+          "$value": 36,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:239:1109",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:429cd481ce315dc85307e30a9d3eea88da2857c5/-1:-1",
+              "targetVariableName": "font/size/text-4xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 40,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:239:1110",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:431c2c62dda896d297bfd602ecd40997535bd4a1/-1:-1",
+              "targetVariableName": "font/line-height/leading-10",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      }
+    },
+    "typography components": {
+      "h1": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1408",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 36,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1401",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:429cd481ce315dc85307e30a9d3eea88da2857c5/-1:-1",
+              "targetVariableName": "font/size/text-4xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-size-lg": {
+          "$type": "number",
+          "$value": 48,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:468:5644",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:0fbf66d1d762e2dc720a7ea286d3f1955431526e/-1:-1",
+              "targetVariableName": "font/size/text-5xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 40,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1402",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:431c2c62dda896d297bfd602ecd40997535bd4a1/-1:-1",
+              "targetVariableName": "font/line-height/leading-10",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 800,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1403",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:44f3350af71251585474bde990d7f46688d14494/-1:-1",
+              "targetVariableName": "font/weight/extrabold",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": -0.4000000059604645,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1404",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e7f6253e2be1ae255a33052143b8a058615f7d5d/-1:-1",
+              "targetVariableName": "font/letter-spacing/tight",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "h2": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1409",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 30,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1410",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ea62b45ea3572798be1dd7528ba92a7304d89092/-1:-1",
+              "targetVariableName": "font/size/text-3xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 36,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1411",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6b71a7277e33ac54623bf9f0ef537fe51f6a8252/-1:-1",
+              "targetVariableName": "font/line-height/leading-9",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 600,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1412",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a8288fd32d2318f8ee27e53b801d05eb3097e233/-1:-1",
+              "targetVariableName": "font/weight/semibold",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": -0.4000000059604645,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1413",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e7f6253e2be1ae255a33052143b8a058615f7d5d/-1:-1",
+              "targetVariableName": "font/letter-spacing/tight",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "h3": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1414",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1415",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e35974f7778f26f880935706337788238db94f65/-1:-1",
+              "targetVariableName": "font/size/text-2xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 32,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1416",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c098fce0fe2cd65acc808ba777f37516f8d46efe/-1:-1",
+              "targetVariableName": "font/line-height/leading-8",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 600,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1417",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a8288fd32d2318f8ee27e53b801d05eb3097e233/-1:-1",
+              "targetVariableName": "font/weight/semibold",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": -0.4000000059604645,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1418",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e7f6253e2be1ae255a33052143b8a058615f7d5d/-1:-1",
+              "targetVariableName": "font/letter-spacing/tight",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "h4": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1419",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1420",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:13ee307e10a66952288207b1044575f8ab9933e6/-1:-1",
+              "targetVariableName": "font/size/text-xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 28,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1421",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fd267da3427b02dac746578b0fe52b23cae19371/-1:-1",
+              "targetVariableName": "font/line-height/leading-7",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 600,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1422",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a8288fd32d2318f8ee27e53b801d05eb3097e233/-1:-1",
+              "targetVariableName": "font/weight/semibold",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": -0.4000000059604645,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1423",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e7f6253e2be1ae255a33052143b8a058615f7d5d/-1:-1",
+              "targetVariableName": "font/letter-spacing/tight",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "p": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1424",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1425",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:11283d212fa7a6acc83abe47e91b67d34cd4a97d/-1:-1",
+              "targetVariableName": "font/size/text-base",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 28,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1426",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fd267da3427b02dac746578b0fe52b23cae19371/-1:-1",
+              "targetVariableName": "font/line-height/leading-7",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 400,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1427",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:99b838755e3698f04b49a6fe5758c146193b2954/-1:-1",
+              "targetVariableName": "font/weight/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1428",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e289eac2c9e740bbb7a203f4302d0400505738a3/-1:-1",
+              "targetVariableName": "font/letter-spacing/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "blockquote": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1429",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1430",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:11283d212fa7a6acc83abe47e91b67d34cd4a97d/-1:-1",
+              "targetVariableName": "font/size/text-base",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1431",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5b84ffa5abe86114f6ef8b2afa04d540fc1f47f6/-1:-1",
+              "targetVariableName": "font/line-height/leading-6",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 400,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1432",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:99b838755e3698f04b49a6fe5758c146193b2954/-1:-1",
+              "targetVariableName": "font/weight/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1433",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e289eac2c9e740bbb7a203f4302d0400505738a3/-1:-1",
+              "targetVariableName": "font/letter-spacing/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-style": {
+          "$type": "string",
+          "$value": "italic",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1436",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e457907eef2f45e7f3691c228826507a32d03b7c/-1:-1",
+              "targetVariableName": "font/style/italic",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "list": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1437",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1438",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:11283d212fa7a6acc83abe47e91b67d34cd4a97d/-1:-1",
+              "targetVariableName": "font/size/text-base",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 28,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1439",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fd267da3427b02dac746578b0fe52b23cae19371/-1:-1",
+              "targetVariableName": "font/line-height/leading-7",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 400,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1440",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:99b838755e3698f04b49a6fe5758c146193b2954/-1:-1",
+              "targetVariableName": "font/weight/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1441",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e289eac2c9e740bbb7a203f4302d0400505738a3/-1:-1",
+              "targetVariableName": "font/letter-spacing/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "inline code": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-mono}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1444",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1445",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:092bc86c0381de98b4a5e1444e36cf935c70a7f3/-1:-1",
+              "targetVariableName": "font/size/text-sm",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1446",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:512a3a42354580d4b948f44ecbc75331e3f1ba54/-1:-1",
+              "targetVariableName": "font/line-height/leading-5",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 600,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1447",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a8288fd32d2318f8ee27e53b801d05eb3097e233/-1:-1",
+              "targetVariableName": "font/weight/semibold",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1448",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e289eac2c9e740bbb7a203f4302d0400505738a3/-1:-1",
+              "targetVariableName": "font/letter-spacing/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "lead": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1451",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 20,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1452",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:13ee307e10a66952288207b1044575f8ab9933e6/-1:-1",
+              "targetVariableName": "font/size/text-xl",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 28,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1453",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fd267da3427b02dac746578b0fe52b23cae19371/-1:-1",
+              "targetVariableName": "font/line-height/leading-7",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 400,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1454",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:99b838755e3698f04b49a6fe5758c146193b2954/-1:-1",
+              "targetVariableName": "font/weight/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1455",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e289eac2c9e740bbb7a203f4302d0400505738a3/-1:-1",
+              "targetVariableName": "font/letter-spacing/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "large": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1456",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 18,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1457",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5a44cd8ba93266ec3072a85675a384b02e12f7b0/-1:-1",
+              "targetVariableName": "font/size/text-lg",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 28,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1458",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fd267da3427b02dac746578b0fe52b23cae19371/-1:-1",
+              "targetVariableName": "font/line-height/leading-7",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 600,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1459",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a8288fd32d2318f8ee27e53b801d05eb3097e233/-1:-1",
+              "targetVariableName": "font/weight/semibold",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1460",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e289eac2c9e740bbb7a203f4302d0400505738a3/-1:-1",
+              "targetVariableName": "font/letter-spacing/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "small": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:22:1461",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1462",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:092bc86c0381de98b4a5e1444e36cf935c70a7f3/-1:-1",
+              "targetVariableName": "font/size/text-sm",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 14,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1463",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:092bc86c0381de98b4a5e1444e36cf935c70a7f3/-1:-1",
+              "targetVariableName": "font/size/text-sm",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 500,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1464",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e17bba484a46117d757780c225b3d8b69462bbee/-1:-1",
+              "targetVariableName": "font/weight/medium",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:22:1465",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3016516c6521a1b532576852f532b0153693c3fa/-1:-1",
+              "targetVariableName": "font/line-height/leading-4",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      },
+      "table": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{typography.font family.font-sans}",
+          "$extensions": {
+            "com.figma.type": "string",
+            "com.figma.variableId": "VariableID:468:5325",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "font-size": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:468:5326",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:11283d212fa7a6acc83abe47e91b67d34cd4a97d/-1:-1",
+              "targetVariableName": "font/size/text-base",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight": {
+          "$type": "number",
+          "$value": 400,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:468:5328",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:99b838755e3698f04b49a6fe5758c146193b2954/-1:-1",
+              "targetVariableName": "font/weight/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "font-weight-bold": {
+          "$type": "number",
+          "$value": 700,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:468:5491",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4a2c61cb5e6e99d7cfd588a7c0cd892e247523c0/-1:-1",
+              "targetVariableName": "font/weight/bold",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        },
+        "letter-spacing": {
+          "$type": "number",
+          "$value": 0,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:468:5329",
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e289eac2c9e740bbb7a203f4302d0400505738a3/-1:-1",
+              "targetVariableName": "font/letter-spacing/normal",
+              "targetVariableSetId": "VariableCollectionId:9924daa130aee494e2eb21e4779a3b1d9b998d0a/-1:-1",
+              "targetVariableSetName": "1. TailwindCSS"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Default"
+  }
+}
